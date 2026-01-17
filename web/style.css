@@ -1,0 +1,25 @@
+@font-face { font-family: "GROBOLD"; src: url(GROBOLD.ttf); font-weight: normal; }
+body {
+	margin: 0; padding: 0;
+	overflow: hidden !important;
+	border: none !important;
+	font-family: "Arial", "Helvetica" !important;
+	background: #a4a4a4;
+	cursor: pointer;
+}
+body.statusBg { background-image: url('newsbg.jpg'); background-repeat: no-repeat; center top no-repeat; overflow: hidden; }
+ul, li { padding: 0; margin: 0; list-style: none; }
+.serverStatus { width: 403px; height: 32px; overflow: hidden !important; }
+.serverStatus span { position: absolute; top: 0; left: 0; }
+.loginServer img { position: relative; top: 4px; left: 38px; }
+.charServer img { position: relative; top: 4px; left: 134px; }
+.mapServer img { position: relative; top: 4px; left: 230px; }
+span.onlineCount { display: block; width: 80px; height: 20px; color: #d9c299; font-size: 15pt; text-align: center; position: relative; top: 1px; left: 320px; font-family: "GROBOLD"; font-weight: bold; }
+#news { width: 388px; height: 179px; overflow: hidden; background: #040a13; padding: 0 5px 5px 5px; }
+#news table { width: 100%; margin: 0; padding: 0; border-collapse: collapse; font-size: 9pt; }
+#news table td.image { width: 50px; position: relative; top: 0px; padding: 0 0; margin: 0; }
+#news table td { vertical-align: middle; padding: 3px 0; background: url(divider.png) center bottom repeat-x; padding: 4px 0 4px 0; }
+#news table tr td a { color: #fefefe; font-family: "Arial"; text-decoration: none; font-weight: normal; font-style: normal; display: block; }
+
+.clear { clear: both; }
+                            
